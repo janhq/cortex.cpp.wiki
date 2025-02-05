@@ -1,14 +1,19 @@
 ## Abstract
 
-Cortex.cpp is a local AI API platform designed to run and customize machine learning models on user hardware. It provides a lightweight, high-performance runtime for inference tasks, supporting multiple models and custom inference backends.
+Cortex is a C++ application designed to run and customize machine learning models on any hardware. It provides a lightweight, high-performance runtime for inference tasks, supporting multiple models and custom backends where you build the logic in your favorite tool and Cortex does the rest.
 
 ## Motivation
 
-AI has taken the world by storm since the release of GPT-3, Stable Diffusion, and other models in the space of consumer products and enterprise-level applications, but it hasn't yet made it into the mainstream of robotics. Meaning, there is no software (open source or proprietary) yet that can serve as the brain of a robot (or the `pip install a-robots-brain`), and that's what we will shape Cortex to be:
+AI has taken the world by storm since the release of GPT-3, Stable Diffusion, and other models in the space of consumer products and enterprise-level applications, but it hasn't yet made it into the mainstream of robotics. Meaning, that there is no software (open source or proprietary) yet that can serve as the brain of a robot (or the `pip install a-robots-brain`), and that's what we will shape Cortex to be:
 
 > The open-source brain for robots: vision, speech, language, tabular, and action -- the cloud is optional.
 
 ## Functional Requirements
+
+At its core, Cortex offers the following functionalities:
+- A server for communication between the host and the instructions provider
+- An inference engine
+- Model management capabilities
 
 ### Model Management
 - Users can download models from external sources (Hugging Face, custom repositories).
@@ -68,16 +73,14 @@ Provides simplified management of models.
 - Manages model loading, unloading, and switching.
     Uses optimized quantized formats for faster inference.
 
-Inference Backend
+### Inference Backend
+- Supports multiple engines llama.cpp.
+- GPU acceleration where applicable.
 
-    Supports multiple engines (default: llama.cpp, future: ONNXRuntime, TensorRT-LLM).
-    GPU acceleration where applicable.
-
-5. Deployment & Installation
-5.1 Installation Methods
-
-    Local Installer: Standalone package with all dependencies.
-    Network Installer: Downloads dependencies dynamically.
+## Deployment & Installation
+### Installation Methods
+- Local Installer: Standalone package with all dependencies.
+- Network Installer: Downloads dependencies dynamically.
 
 5.2 Supported Platforms
 
@@ -85,8 +88,12 @@ Inference Backend
     macOS: .pkg installer.
     Windows: .exe installer.
 
-6. Use Cases
-6.1 Local AI Chatbot
+## Use Cases
+
+- Robot manipulation
+- On-device AI service
+
+### Local AI Chatbot
 
 A developer downloads a Llama3 model and runs a chatbot locally using:
 
