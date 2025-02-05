@@ -4,7 +4,7 @@ Cortex.cpp is a local AI API platform designed to run and customize machine lear
 
 ## Motivation
 
-AI has taken the world by storm since the release of GPT-3, Stable Diffusion and other models when it comes to consumer products and enterprise-level applications, but it hasn't yet made it into the mainstream of robotics. Meaning, there is no software yet that can serve as `pip install a-robots-brain`, and that's what we will shape Cortex to be:
+AI has taken the world by storm since the release of GPT-3, Stable Diffusion, and other models in the space of consumer products and enterprise-level applications, but it hasn't yet made it into the mainstream of robotics. Meaning, there is no software (open source or proprietary) yet that can serve as the brain of a robot (or the `pip install a-robots-brain`), and that's what we will shape Cortex to be:
 
 > The open-source brain for robots: vision, speech, language, tabular, and action -- the cloud is optional.
 
