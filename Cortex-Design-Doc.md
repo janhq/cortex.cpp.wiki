@@ -14,6 +14,7 @@ At its core, Cortex offers the following functionalities:
 - A server for communication between the host and the instructions provider
 - An inference engine
 - Model management capabilities
+- Storage
 
 ### Model Management
 - Users can download models from external sources (Hugging Face, custom repositories).
@@ -52,6 +53,11 @@ At its core, Cortex offers the following functionalities:
 ### Scalability
 - Multi-threaded execution to utilize available CPU cores.
 - Future support for distributed inference across devices.
+
+## Storage
+- downloaded models get stored on-device
+- Interactions with models are stored in a sqlite (or flavor of sqlite) database
+- metrics and embeddings are stored in a separate analytical database (e.g., lancedb or libsql)
 
 ## System Architecture
 ### High-Level Design
