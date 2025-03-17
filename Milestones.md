@@ -2,38 +2,69 @@
 
 ## March & April 2025 - Caffeinated Sloth
 
+![sloth](https://replicate.delivery/xezq/TcEKD1wluZpvKxw1LYjpjvjIGEglf0p6tVYdbDAe2BY32QZUA/tmpvalo7f51.png)
+
 **Mission:** Build the market's best single-node inference server - methodical yet surprisingly fast.
 
-**March Focus: Precision Architecture**
+## March Focus: Vision & Security
+We're tightening Cortex's foundation this month. Improving security protocols, enhancing reliability, and making configuration more flexible. We'll roll out new benchmarking tools to measure our progress and create tutorials to help users get the most out of Cortex.
 
-We're tightening Cortex's foundation this month. Improving security protocols, enhancing reliability, and making configuration more flexible. We'll roll out new benchmarking tools to measure our progress and create tutorials to help users get the most from our platform.
-
-**April Focus: Accelerated Evolution**
-
-April is all about making Cortex faster and easier to use. We're launching two videos - an intro to Cortex on YouTube and a technical presentation at C++Now. The Python engine gets supercharged with vLLM integration, and we're adding Intel GPU support to expand hardware compatibility.
-Key Deliverables:
+## April Focus: User Experience & Visibility
+April is all about making Cortex more accessible. We're launching a redesigned documentation website and a revamped Model Hub with improved search and metrics. Two videos are in the pipeline - an introduction to Cortex on YouTube and a technical presentation at C++Now to showcase our capabilities to new audiences.
 
 **Key Deliverables:**
 - Hardened security measures
 - Flexible configuration options
 - Comprehensive benchmarking suite
-- Python engine performance boost
-- Intel GPU support
+- New documentation website
+- Revamped Model Hub interface
 - Introduction and technical videos
 
-## May 2025 - Quantum Waffle
+## May & June 2025 - Quantum Waffle
 
-# Quantum Waffle (May 2025)
+![waffle](https://replicate.delivery/xezq/xF9XSnQLCwrYMdczLPgaGTenu4gsbsrelr62mkNhB2usehyoA/tmpqzd85uiv.png)
 
-**Mission:** Expand Cortex's reach through better distribution channels and improved developer experience.
+**Mission:** Expand Cortex's reach through multiple platforms and enhanced performance.
 
-## May Focus: Distribution & Access
-This month is about making Cortex available everywhere developers want it. We're adding support for multiple package managers, creating specialized Docker images for different use cases, and launching our redesigned documentation site. The new Model Hub will make finding and using the right models simpler than ever, while expanded GPU support ensures more hardware compatibility.
+## May & June Focus: Distribution & Performance
+This month focuses on making Cortex available across more platforms and boosting performance. We're integrating with multiple package managers for different operating systems, enhancing our Python Engine with vLLM integration, and adding support for more GPU architectures including Intel GPUs. These improvements will dramatically expand our compatibility and processing capabilities.
 
 **Key Deliverables:**
-- Package manager integrations (npm, pip, etc.)
+- OS package manager integrations (apt, brew, chocolatey, etc.)
+- Enhanced Python Engine with vLLM integration
+- Support for additional GPU architectures including Intel
 - Specialized Docker images for various deployment scenarios
-- Redesigned documentation site with improved navigation
-- New Model Hub interface with enhanced filtering and metrics
-- Support for additional GPU architectures
-- Streamlined developer workflows and CLI improvements
+- Performance optimization across platforms
+- Cross-platform compatibility improvements
+
+
+## July & August 2025 - Thinking Brick
+
+![brick](https://replicate.delivery/xezq/bUPDE8eCdi2hHiOfxUge9AN7un9ExoKiIOkBxH4pQi4GahyoA/tmp_rc6snev.png)
+
+
+**Mission:** Transform Cortex from a standalone inference server into a robust AI development platform with advanced context capabilities.
+
+## Integration & Intelligence
+During these months, we're building the foundation for more sophisticated AI applications. We'll focus on developing SDKs for multiple languages to make Cortex integration seamless across different dev environments. Adding memory capabilities will allow for persistent conversations, while our RAG implementation will enable knowledge-grounded responses. A new syncing layer will keep distributed deployments consistent across environments.
+
+We could also incorporate:
+- Workflow orchestration for multi-step AI processes
+- Fine-tuning toolkit for model customization
+- Vector database integrations for efficient knowledge retrieval
+- Custom plugin architecture for extensibility
+- Interactive playground for rapid prototyping
+- Monitoring dashboard for inference tracking
+
+**Key Deliverables:**
+- JavaScript and Python SDKs
+- Conversation memory system
+- Retrieval Augmented Generation (RAG) framework
+- Multi-environment syncing mechanism (optional)
+- Metrics Endpoint
+- Workflow orchestration tools (optional)
+- Plugin system for custom extensions
+- Model fine-tuning capabilities (optional)
+- Performance monitoring dashboard 
+
+The Thinking Brick milestone represents our evolution from a fast inference engine to a complete AI development platform - solid as a brick but with the intelligence to adapt and learn.
